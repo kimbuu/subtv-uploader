@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SubTV Uploader</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+  h1 { font-size: 1.8rem; margin-bottom: .2rem; }
+  .sub { color: #59636e; margin-top: 0; }
+  a { color: #0969da; }
+  footer { margin-top: 40px; font-size: .9rem; color: #59636e; }
+</style>
+</head>
+<body>
+<h1>SubTV Uploader</h1>
+<p class="sub">A private, single-user desktop tool for the YouTube channel “SubTV Deltaforce”.</p>
+
+<h2>What it does</h2>
+<p>SubTV Uploader is a small script that runs on the channel owner's own computer. It uploads videos that the owner has made to the owner's own YouTube channel, <a href="https://www.youtube.com/channel/UCroSLoja-iku_3K5PL6pQCA">SubTV Deltaforce</a>, and schedules them to go public at a set time.</p>
+<ul>
+  <li>Uploads a video with its title, description and tags, and sets a scheduled publish time (<code>videos.insert</code>).</li>
+  <li>Sets the custom thumbnail for that video (<code>thumbnails.set</code>).</li>
+  <li>Reads the owner's own channel and uploaded videos to confirm the right channel is selected and that a video was scheduled correctly (<code>channels.list</code>, <code>videos.list</code>).</li>
+</ul>
+<p>The tool is not offered to the public. It has a single user, the channel owner, and it never accesses any other user's account or data.</p>
+
+<h2>Links</h2>
+<ul>
+  <li><a href="privacy.html">Privacy Policy</a></li>
+  <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+
+<footer>SubTV Uploader uses YouTube API Services. Contact: <a href="https://github.com/kimbuu/subtv-uploader/issues">open an issue on GitHub</a>.</footer>
+</body>
+</html>
